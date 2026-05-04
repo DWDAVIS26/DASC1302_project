@@ -2,7 +2,7 @@ import yfinance as yf
 import pandas as pd
 import os
 from fredapi import Fred
-from src.utils import ensure_dir, load_tickers
+from utils import ensure_dir, load_tickers
 
 RAW_PRICE_DIR = "data/raw/prices/"
 RAW_FRED_DIR = "data/raw/fred/"
